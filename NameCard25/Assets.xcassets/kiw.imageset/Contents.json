@@ -1,0 +1,15 @@
+{
+  "images" : [
+    {
+      "filename" : "Photo on 28-10-2568 BE at 13.11.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "properties" : {
+    "localizable" : true
+  }
+}
